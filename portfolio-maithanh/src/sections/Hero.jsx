@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDownRight, Code2, Download, Languages, Mail } from "lucide-react";
+import { ArrowDownRight, Code2, Download, Languages, Mail, Phone } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { personalInfo } from "../data/portfolioData";
 
@@ -111,7 +111,7 @@ export default function Hero() {
                             href="#contact"
                             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border border-sky-300 text-slate-800 font-semibold hover:bg-[#d3ecfa]/60 transition dark:bg-slate-800 dark:border-slate-600 dark:text-slate-100 dark:hover:bg-slate-700"
                         >
-                            <Download size={17} /> Download CV
+                            <Phone size={17} /> Contact
                         </a>
                     </div>
 

@@ -20,7 +20,7 @@ export default function App() {
         <Contact />
       </main>
       <footer className="py-6 text-center text-xs text-slate-500 border-t border-pastelBlue/70">
-        © {new Date().getFullYear()} Nguyen Tran Mai Thanh. Built with ReactJS & Tailwind CSS.
+        © {new Date().getFullYear()} Nguyen Tran Mai Thanh.
       </footer>
     </div>
   );

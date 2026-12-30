@@ -24,7 +24,7 @@ export const personalInfo = {
 export const pillars = [
   {
     title: "Backend & Full-Stack",
-    desc: "Building scalable REST APIs, microservices with Spring Boot & Kafka, and responsive React/TypeScript web applications.",
+    desc: "Building scalable REST APIs, microservices with Spring Boot & Kafka, and responsive React / TypeScript web applications.",
     icon: "Code2",
   },
   {
@@ -33,7 +33,7 @@ export const pillars = [
     icon: "ClipboardList",
   },
   {
-    title: "Software Testing (QA)",
+    title: "Software Testing (QA / QC)",
     desc: "Designing detailed Test Cases, performing functional testing, bug verification, and root-cause troubleshooting.",
     icon: "ShieldCheck",
   },
@@ -41,7 +41,7 @@ export const pillars = [
 
 export const experiences = [
   {
-    role: "Full-Stack Developer Intern / Trainee (Part-time)",
+    role: "Full-Stack Developer Intern (Part-time)",
     company: "NAB Innovation Centre Vietnam",
     location: "Ho Chi Minh City",
     period: "Jul 2026 - Sep 2026",
@@ -53,7 +53,7 @@ export const experiences = [
     tags: ["Java", "JavaScript", "Agile/Scrum", "Code Review", "AI Tools"],
   },
   {
-    role: "Full-Stack Intern / Collaborator (Full-time)",
+    role: "Full-Stack Developer Collaborator (Full-time)",
     company: "IDTEK",
     location: "Ho Chi Minh City",
     period: "Dec 2025 - May 2026",
@@ -62,7 +62,7 @@ export const experiences = [
       "Developed backend REST APIs using .NET and Entity Framework (Database-First), including the Sales Phase module.",
       "Analyzed business workflows, clarified technical requirements, investigated bugs, and validated feature stability.",
     ],
-    tags: ["React", "TypeScript", ".NET", "Entity Framework", "SQL Server", "CRM"],
+    tags: ["React", "TypeScript", ".NET", "Entity Framework", "SQL Server", "CRM", "AI Tools"],
   },
 ];
 
@@ -78,7 +78,10 @@ export const projects = [
     tech: ["Java", "Spring Boot", "Spring Cloud", "Kafka", "Redis", "MySQL"],
     repo: "https://github.com/maithanh1307/E-commerce",
     demo: null,
-    docs: null,
+    docs: {
+      diagram:
+        "https://drive.google.com/file/d/1rcKd7Vr5UdpVT5ApR-Ni3dUjP2b9KOmu/view?usp=sharing",
+    },
   },
   {
     title: "Student Task Manager (NAB WeCamp)",
@@ -99,6 +102,19 @@ export const projects = [
     },
   },
   {
+    title: "Mofu (Flashcard Application)",
+    period: "Jan 2026 - Jun 2026",
+    role: "Full-Stack Developer",
+    teamSize: "2",
+    category: "Mobile / AI",
+    description:
+      "An AI-powered English vocabulary learning application developed as a graduation thesis project, using flashcards and spaced repetition (FSRS) to help users memorize vocabulary effectively. Developed features including flashcard management, study sessions, learning progress tracking, gamification, and an AI chatbot for personalized learning support.",
+    tech: ["Flutter", "Dart", "Firebase", "AI Agent"],
+    repo: "https://github.com/rstzsy/FlashCardApp",
+    demo: null,
+    docs: null,
+  },
+  {
     title: "SkillForge (AI IELTS Platform)",
     period: "Sep 2025 - Dec 2025",
     role: "Full-Stack Developer",
@@ -106,7 +122,7 @@ export const projects = [
     category: "Full-Stack / AI",
     description:
       "Online learning platform that analyzes learners' weaknesses and generates personalized IELTS study roadmaps. Integrated Gemini AI for speaking assessments covering pronunciation, fluency, and accuracy with progress tracking.",
-    tech: ["ReactJS", "Tailwind CSS", "Python", "Node.js", "Firebase", "Gemini AI"],
+    tech: ["ReactJS", "Tailwind CSS", "Python", "Node.js", "Firebase", "AI Agent"],
     repo: "https://github.com/rstzsy/SkillForge",
     demo: "https://skill-94f02.web.app/",
     docs: {
@@ -119,11 +135,11 @@ export const projects = [
 export const skillGroups = [
   {
     title: "Languages & Frameworks",
-    items: ["Java", "Spring Boot", "Spring Cloud", "React", "TypeScript", "JavaScript", "Python", ".NET", "Node.js"],
+    items: ["Java", "Spring Boot", "Spring Cloud", "React", "TypeScript", "JavaScript", "Python", ".NET", "Node.js", "Flutter"],
   },
   {
     title: "Database, Messaging & Tools",
-    items: ["MySQL", "SQL Server", "Redis", "Apache Kafka", "Firebase", "Docker", "Git/GitHub", "Postman", "Figma"],
+    items: ["MySQL", "SQL Server", "Redis", "Apache Kafka", "Firebase", "Docker", "Git/GitHub", "Postman", "Figma", "Swagger"],
   },
   {
     title: "Business Analysis & Testing",
@@ -137,6 +153,7 @@ export const skillGroups = [
       "Troubleshooting",
       "Agile/Scrum",
       "draw.io",
+      "Microsoft Office"
     ],
   },
 ];
